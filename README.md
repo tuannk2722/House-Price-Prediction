@@ -20,12 +20,46 @@ The "House Price Prediction" project aims to develop a model that can accurately
 
 ## Getting Started
 
-To run this project locally, follow these steps:
+Để chạy dự án này trên máy tính của bạn (chạy local), hãy làm theo các bước sau:
 
-1. Clone the repository: `gh repo clone MYoussef885/House_Price_Prediction`
-2. Install the required libraries: `If you're using Google Colab, you don't need to pip install. Just follow the importing the dependencies section.`
-3. Launch Google Colab: `https://colab.research.google.com/`
-4. Open the `House_Price_Prediction.ipynb` file and run the notebook cells sequentially.
+### 1. Clone dự án về máy
+```bash
+git clone https://github.com/MYoussef885/House_Price_Prediction.git
+cd House_Price_Prediction
+```
+
+### 2. Thiết lập Môi trường ảo (Khuyến nghị)
+Bạn nên tạo một môi trường ảo để cài đặt các thư viện không ảnh hưởng đến hệ thống máy tính của bạn.
+**Trên Windows:**
+```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+```
+**Trên Mac/Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Cài đặt các thư viện cần thiết
+Dự án yêu cầu một số thư viện cơ bản của Python cũng như FastAPI để chạy server:
+```bash
+pip install fastapi uvicorn joblib scikit-learn pandas numpy
+```
+
+### 4. Khởi chạy Backend Server (API)
+Khởi động máy chủ FastAPI bằng lệnh sau:
+```bash
+uvicorn app:app --reload
+```
+*Máy chủ API sẽ bắt đầu chạy tại địa chỉ: `http://localhost:8000`*
+
+### 5. Mở Giao diện Web (Frontend)
+- Bạn chỉ cần mở file `index.html` bằng bất kỳ trình duyệt web nào (như Chrome, Edge) bằng cách click đúp vào file đó.
+- Điền các thông số về căn nhà và nhấn nút **"Dự đoán giá nhà"** để xem kết quả do mô hình AI dự đoán!
+
+### 6. (Tùy chọn) Xem quá trình huấn luyện mô hình (Notebook)
+Nếu bạn muốn xem quá trình phân tích dữ liệu và huấn luyện mô hình, bạn có thể chạy file `15_4_house_price_prediction.ipynb` trên Jupyter Notebook hoặc [Google Colab](https://colab.research.google.com/).
 
 ## Conclusion
 
